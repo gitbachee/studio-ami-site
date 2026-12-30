@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="ja" data-lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>合同会社スタジオAMI｜Studio AMI LLC</title>
+<meta name="description" content="合同会社スタジオAMI（大阪市浪速区）の会社概要。日韓コンテンツのローカライゼーション、デジタルコンテンツの企画・制作、制作支援ツールの開発・運営。">
+<meta name="robots" content="noarchive">
+<link rel="canonical" href="https://studio-ami.net/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Studio AMI LLC">
+<meta property="og:title" content="合同会社スタジオAMI｜Studio AMI LLC">
+<meta property="og:description" content="日韓コンテンツのローカライゼーション、デジタルコンテンツの企画・制作、制作支援ツールの開発・運営。">
+<meta property="og:url" content="https://studio-ami.net/">
+<meta property="og:image" content="https://studio-ami.net/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>
+  (function () {
+    try {
+      // 既定は日本語。?lang=ko のリンクで開いた時と、同じタブ内で切り替えた時だけ韓国語
+      var q = (location.search.match(/[?&]lang=(ja|ko)(?:&|$)/) || [])[1];
+      var l = q || sessionStorage.getItem('ami-lang') || 'ja';
+      try { localStorage.removeItem('ami-lang'); } catch (e) {}   // 以前の版がブラウザに残した言語設定を消す
+      document.documentElement.dataset.lang = l;
+      document.documentElement.lang = l;
+    } catch (e) {}
+    try {
+      if ('animate' in document.documentElement) {
+        document.documentElement.classList.add('logo-anim');
+        // 「動きを減らす」設定（Windows の「アニメーション効果」オフも含む）の人には、動きのない静かな版を見せる
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.dataset.motion = 'calm';
+        // 万一スクリプトが止まってもロゴが消えたままにならないように
+        setTimeout(function () { document.documentElement.classList.remove('logo-anim'); }, 7000);
+      }
+    } catch (e) {}
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rokkitt:wght@600&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "合同会社スタジオAMI",
+  "alternateName": ["Studio AMI LLC", "합동회사 스튜디오 아미"],
+  "url": "https://studio-ami.net/",
+  "logo": "https://studio-ami.net/logo.png",
+  "telephone": "+81-6-7878-5355",
+  "foundingDate": "2024",
+  "address": {
+    "@type": "PostalAddress",
+    "postalCode": "556-0011",
+    "addressRegion": "大阪府",
+    "addressLocality": "大阪市浪速区",
+    "streetAddress": "難波中2-7-16-302",
+    "addressCountry": "JP"
+  }
+}
+</script>
+<style>
+  :root {
+    --paper: #FFFFFF;
+    --ink: #2A2420;
+    --ink-2: #5C524A;
+    --tan: #B08458;
+    --tan-deep: #855F3C;
+    --line: #DADADF;
+    --label: #F5F5F6;
+    --band: #4A1F26;
+    --band-text: #E3CFCF;
+    --sans: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+    --latin: "Rokkitt", Georgia, serif;
+  }
+  html[data-lang="ko"] { --sans: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif; }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 15px;
+    line-height: 1.9;
+    letter-spacing: .04em;
+    line-break: strict;
+    -webkit-font-smoothing: antialiased;
+  }
+  html[data-lang="ko"] body { letter-spacing: 0; word-break: keep-all; }
+  html[data-lang="ja"] [lang="ko"]:not(.keep),
+  html[data-lang="ko"] [lang="ja"]:not(.keep) { display: none !important; }
+  h1, h2, h3, p, ul, dl, dd { margin: 0; }
+  ul { padding: 0; list-style: none; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--tan); outline-offset: 3px; }
+  .nw { white-space: nowrap; }
+
+  /* 言語切替 */
+  .lang { position: absolute; top: 18px; right: 22px; display: flex; gap: 8px; align-items: center; font-size: 12.5px; color: var(--line); z-index: 2; }
+  .lang button { all: unset; cursor: pointer; padding: 4px 2px; color: var(--ink-2); white-space: nowrap; }
+  .lang button[aria-pressed="true"] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--tan); text-underline-offset: .45em; }
+  .lang button:focus-visible { outline: 2px solid var(--tan); outline-offset: 2px; }
+
+  /* ファーストビュー：ロゴだけ */
+  .hero { position: relative; overflow: hidden; min-height: min(88vh, 820px); display: grid; place-items: center; padding: 88px 24px 72px; }
+  .hero h1 { display: flex; flex-direction: column; align-items: center; gap: 26px; font-weight: 500; }
+  .hero-logo { width: clamp(220px, 27vw, 360px); height: auto; display: block; overflow: visible; color: var(--tan); }
+  .hero-logo * { transform-box: fill-box; transform-origin: center; }
+  .hero-logo .fx { opacity: 0; }  /* 演出専用（あ/아・入力中の点・欠ける輪郭・選択枠など）は完成形では見せない */
+  .logo-anim .hero-logo .anim, .logo-anim .hero-name { opacity: 0; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  @media (max-width: 560px) { .hero { min-height: 74vh; } }
+  .hero-name { font-size: 13px; letter-spacing: .26em; color: var(--ink-2); }
+  html[data-lang="ko"] .hero-name { letter-spacing: .18em; }
+
+  /* 見出し */
+  .sec { padding: 96px 24px 112px; }
+  .sec + .sec { padding-top: 24px; }
+  .sec-title { margin-bottom: 40px; text-align: center; font-family: var(--latin); font-weight: 600; font-size: clamp(30px, 6vw, 42px); letter-spacing: .2em; line-height: 1.2; color: var(--tan); }
+  .sec-title::after { content: ""; display: block; width: 28px; height: 1px; margin: 22px auto 0; background: var(--tan); }
+
+  /* ABOUT */
+  .about-lead { max-width: 40em; margin: 0 auto 56px; text-align: center; text-wrap: balance; font-size: clamp(15px, 3.9vw, 17px); font-weight: 500; line-height: 2; }
+  .biz { display: grid; gap: 32px; max-width: 1040px; margin: 0 auto; }
+  @media (min-width: 820px) { .biz { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; } }
+  .card { position: relative; padding: 36px 28px 30px; border: 1px solid var(--line); background: #fff; }
+  .card i { position: absolute; width: 9px; height: 9px; border: 1.5px solid var(--tan); background: var(--paper); }
+  .card i:nth-of-type(1) { top: -5px; left: -5px; }
+  .card i:nth-of-type(2) { top: -5px; right: -5px; }
+  .card i:nth-of-type(3) { bottom: -5px; left: -5px; }
+  .card i:nth-of-type(4) { bottom: -5px; right: -5px; }
+  .card .icons { display: flex; justify-content: center; align-items: center; gap: 20px; height: 56px; margin-bottom: 24px; color: var(--tan); }
+  .card .icons svg { display: block; flex: none; }
+  .card h3 { margin-bottom: 10px; text-align: center; font-size: 15.5px; font-weight: 700; line-height: 1.6; color: var(--tan-deep); }
+  .card p { font-size: 14px; line-height: 1.9; color: var(--ink-2); text-align: center; text-wrap: balance; }
+  html[data-lang="ja"] :is(.about-lead, .card h3, .card p, .co dd) { word-break: auto-phrase; }
+
+  /* COMPANY */
+  .co { max-width: 860px; margin: 0 auto; border-top: 1px solid var(--tan); background: #fff; }
+  .co > div { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); border-bottom: 1px solid var(--line); }
+  .co > div:last-child { border-bottom-color: var(--tan); }
+  .co dt { padding: 18px 22px; background: var(--label); font-size: 13.5px; font-weight: 500; color: var(--tan-deep); }
+  html[data-lang="ja"] .co dt > span { display: block; width: 4.6em; margin: 0 auto; text-align: justify; text-align-last: justify; }
+  .co dd { padding: 18px 26px; font-size: 15px; line-height: 1.85; }
+  .co dd a { text-decoration: none; }
+  @media (max-width: 560px) {
+    .co > div { grid-template-columns: 6.6em minmax(0, 1fr); }
+    .co dt { padding: 14px 10px; font-size: 12.5px; }
+    html[data-lang="ja"] .co dt > span { width: 4.2em; }
+    .co dd { padding: 14px 16px; font-size: 14px; }
+  }
+
+  /* メール表示（文字認証） */
+  .gate-btn { all: unset; cursor: pointer; color: var(--tan-deep); text-decoration: underline; text-underline-offset: .4em; text-decoration-thickness: 1px; }
+  .gate-btn:focus-visible { outline: 2px solid var(--tan); outline-offset: 3px; }
+  .gate-panel { display: inline-flex; flex-direction: column; gap: 10px; font-size: 14px; }
+  .gate-panel canvas { width: 160px; height: 48px; border: 1px solid var(--line); cursor: pointer; }
+  .gate-row { display: flex; gap: 8px; }
+  .gate-row input { width: 9em; padding: 8px 10px; border: 1px solid #CDBBA5; border-radius: 2px; background: #fff; color: var(--ink); font: inherit; font-size: 15px; letter-spacing: .18em; text-transform: uppercase; }
+  .gate-row input::placeholder { letter-spacing: .04em; text-transform: none; color: #9A8E82; }
+  .gate-row input:focus { outline: 2px solid var(--tan); outline-offset: 1px; }
+  .gate-row button { padding: 8px 16px; border: 0; border-radius: 2px; background: var(--ink); color: var(--paper); font: inherit; font-size: 14px; cursor: pointer; }
+  .gate-msg { min-height: 1.2em; font-size: 12.5px; line-height: 1.5; color: #A2412B; }
+  .gate-alt { all: unset; cursor: pointer; align-self: flex-start; font-size: 12.5px; color: var(--ink-2); text-decoration: underline; text-underline-offset: .3em; }
+  .mail-link { color: var(--ink); text-decoration: underline; text-decoration-color: var(--tan); text-underline-offset: .35em; }
+
+  /* フッター */
+  .foot { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 40px 24px 36px; background: var(--band); color: var(--band-text); font-size: 12px; letter-spacing: .08em; }
+  .foot svg { height: 30px; width: auto; color: var(--tan); }
+</style>
+</head>
+<body>
+<div class="lang" role="group" aria-label="Language">
+  <button type="button" data-set-lang="ja" aria-pressed="true">日本語</button>
+  <span aria-hidden="true">/</span>
+  <button type="button" data-set-lang="ko" aria-pressed="false">한국어</button>
+</div>
+
+<header class="hero">
+  <h1>
+    <span class="sr-only">Studio AMI LLC</span>
+    <svg class="hero-logo" viewBox="116.5 76.5 794 853.5" width="794" height="853.5" aria-hidden="true" focusable="false"><g class="frame" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="10.5"><rect class="anim sq" x="145.75" y="132.75" width="38.5" height="38.5" stroke-linejoin="miter"/><rect class="anim sq" x="842.75" y="132.75" width="38.5" height="38.5" stroke-linejoin="miter"/><rect class="anim sq" x="145.75" y="790.75" width="38.5" height="38.5" stroke-linejoin="miter"/><rect class="anim sq" x="842.75" y="790.75" width="38.5" height="38.5" stroke-linejoin="miter"/><path class="anim ln" d="M186.25 152H376.5"/><path class="anim ln" d="M840.75 152H650.5"/><path class="anim ln" d="M186.25 810H376.5"/><path class="anim ln" d="M840.75 810H650.5"/><path class="anim ln" d="M165 173.25V481"/><path class="anim ln" d="M165 788.75V481"/><path class="anim ln" d="M862 173.25V481"/><path class="anim ln" d="M862 788.75V481"/><path class="anim br" d="M333 182H223.75L193.75 212V323"/><path class="anim br" d="M333 780H223.75L193.75 750V639"/><path class="anim br" d="M694 182H803.25L833.25 212V323"/><path class="anim br" d="M694 780H803.25L833.25 750V639"/></g><g id="globe" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"><circle class="anim gdraw" cx="513.5" cy="206.0" r="100.0" style="transform:rotate(-90deg)"/><ellipse class="anim gspin" cx="513.5" cy="206.0" rx="51.4" ry="100.0"/><path class="anim gline" d="M513.5 106.0V306.0"/><path class="anim gline" d="M413.5 206.0H613.5"/><path class="anim glat" d="M442.79 135.29A103 103 0 0 0 584.21 135.29"/><path class="anim glat" d="M442.79 276.71A103 103 0 0 1 584.21 276.71"/></g><g id="pixels" fill="currentColor"><rect class="anim px" x="256" y="220.3" width="34.3" height="34.5" rx="3"/><rect class="anim px" x="225" y="258" width="34.5" height="34" rx="3"/><rect class="anim px" x="328" y="262" width="23" height="24" rx="3"/><rect class="anim px" x="277" y="283.5" width="45" height="43" rx="3"/><rect class="anim px" x="248" y="314" width="34" height="34.5" rx="3"/></g><g id="monitor"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="13.5"><rect class="anim mdraw" x="411.5" y="643.8" width="204" height="136.5" rx="8"/><path class="anim mdraw" d="M488 803.3H539"/></g><g fill="currentColor"><rect class="anim panel" x="428.8" y="661" width="81" height="102" rx="4"/><rect class="anim panel" x="517.2" y="661" width="81" height="47" rx="4"/><rect class="anim panel" x="517.2" y="716" width="81" height="47" rx="4"/></g></g><g id="sparkles"><path class="anim star" fill="currentColor" d="M273.7 710.1C272.4 709.3 270.2 702.2 268.8 694.5C268 690.2 266.1 684.5 264.9 683.2C264.6 682.8 263.3 681.8 262.1 680.9C260.8 680 258.7 678.6 257.4 677.7C256.1 676.8 253.4 675.5 251.4 674.7C245.2 672.3 244.1 670.4 247.2 667.3C248.4 666.1 250.2 665.2 253.1 664.2C261.7 661.4 265 657.6 268 647.2C273.2 629.7 273.4 629.3 276 630.8C278 632 278.6 633.4 280.8 643C283.9 656.8 288 662.3 296.8 664.4C306.9 666.9 308.4 670.5 300.9 674.2C298.9 675.1 296.3 676.2 295.1 676.5C290.7 677.6 283.5 685.6 282.5 690.4C282.3 691.4 281.7 693.8 281.3 695.8C280.8 697.7 280 701.2 279.5 703.5C278.2 709.2 276 711.7 273.7 710.1Z"/><path class="anim star" fill="currentColor" d="M321.3 746.9C320.2 745.4 318.7 740.6 317.7 735.4C316.6 729.9 313.5 726.4 307.1 723.5C299.8 720 299.8 717.2 307.2 714.5C310.1 713.4 313.6 710.7 315.6 707.9C316.2 707.1 317.6 702.8 318.7 698.3C320.8 690.2 320.8 690.2 322.5 690.2C324.8 690.2 326.1 692.6 327.3 698.9C329 708 332 712.5 337.6 714.2C342 715.5 345 717.5 345 719C345 720.3 343.4 721.5 337.6 724.5C332.7 727.1 332.2 727.4 330.8 729.9C329.4 732.6 328 736.8 327 741.7C325.9 747.3 323.2 749.7 321.3 746.9Z"/><g class="fx glint" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"><path d="M262 632l-16 -16"/><path d="M288 632l16 -16"/><path d="M262 704l-16 16"/><path d="M300 668l20 0"/></g></g><g id="bubble"><path class="anim bub" fill="currentColor" d="M668.4 745.9C666.2 744.3 666.7 742.7 671.7 732.8C677 722.2 677 722 673.5 718.2C670.6 715.1 668 711.1 666.8 707.8C666.1 706 665 703.4 664.3 702.1C661.3 696.3 660.8 688.5 663 681.2C667.7 665.3 677.7 653.8 692.8 646.9C706.8 640.5 725.2 637.4 736.1 639.7C738.2 640.1 740.8 640.5 741.8 640.5C746 640.5 763.3 647.2 769.2 651.1C773.1 653.7 782.9 663.4 785.5 667.2C790.9 675.3 792 678.9 792 689.1C792 700.3 789.3 706.7 780.2 717.1C770.5 728.2 760.7 733.8 743.1 738.2C734.9 740.3 721.8 740.8 716.7 739.3C715.4 738.8 713.6 738.5 712.8 738.5C712 738.5 710.1 738.2 708.5 737.8C698.9 735.3 697.8 735.4 687.5 740C674.3 745.9 670.1 747.2 668.4 745.9Z"/><text class="fx ja" x="727.5" y="708.9" text-anchor="middle" font-size="50" font-weight="700" fill="#FFFFFF" font-family="Zen Kaku Gothic New, sans-serif">あ</text><text class="fx ko" x="726.5" y="707.9" text-anchor="middle" font-size="50" font-weight="700" fill="#FFFFFF" font-family="Noto Sans KR, sans-serif">아</text></g><g id="chat"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path class="anim ckeep" stroke-width="12.0" d="M771.5 261.5V253.5A23 23 0 0 0 748.5 230.5H668A23 23 0 0 0 645 253.5V308A23 23 0 0 0 668 331H681.5L683 352.5L717.5 331"/><path class="fx cgone" stroke-width="12.0" d="M717.5 331H748.5A23 23 0 0 0 771.5 308V261.5"/><path class="anim arrow" stroke-width="13.0" d="M735 382.4H789A22 22 0 0 0 811 360.4V314.5A22 22 0 0 0 789 292.5H728"/></g><path class="anim ahead" fill="currentColor" stroke="currentColor" stroke-width="3" stroke-linejoin="round" d="M702 292.5L729 272V313Z"/><circle class="fx dot" cx="686" cy="281" r="7" fill="currentColor"/><circle class="fx dot" cx="708" cy="281" r="7" fill="currentColor"/><circle class="fx dot" cx="730" cy="281" r="7" fill="currentColor"/><g class="fx impact" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"><path d="M760 262l-9 -13"/><path d="M784 266l11 -11"/><path d="M790 302l15 4"/><path d="M782 326l11 11"/></g></g><g id="ami" fill="currentColor"><path class="anim lt" d="M228.1 587C223.2 586.7 222.8 586.6 221.7 585.3C218.8 582 220.6 579.1 228 574.9C236.6 570.1 243.3 561.1 246.7 549.9C247.4 547.6 249.3 541.7 251 536.8C254.4 526.4 257.6 515.7 258.8 511C260 505.9 263.3 495.2 267 483.8C268.9 478 271.1 470.7 272 467.5C273.5 461.9 275.9 454.4 279.3 444.2C280.2 441.5 282 435.4 283.4 430.8C287.6 416.7 289.9 409.5 291.8 404C294.7 395.5 294.2 392.4 289.2 389.2C284 385.9 283.2 378.5 287.9 376.9C289.9 376.3 351.8 375.6 355.9 376.3C361.6 377.1 361.3 382.1 355.3 387.9C350.8 392.3 349.3 398 351.3 403.5C351.7 404.7 352.7 408.2 353.5 411.2C354.3 414.3 355.7 419 356.7 421.8C357.6 424.5 359 428.8 359.7 431.2C360.5 433.7 362.4 440 364.1 445.2C365.8 450.5 368.4 458.8 370 463.8C371.6 468.7 373.6 475.1 374.5 478C375.3 480.9 376.6 484.6 377.2 486.3C377.9 488 379 491.6 379.8 494.3C380.5 497 382.2 502.4 383.5 506.2C384.8 510.1 386.5 515.2 387.1 517.5C387.8 519.8 389.7 526.2 391.5 531.7C393.2 537.2 395 543.6 395.5 546C396.1 548.4 397.4 552.3 398.5 554.5C399.6 556.8 400.5 559 400.5 559.3C400.5 562.2 410.4 573.3 415.8 576.4C420.2 579 421.5 581 420.4 583.9C419.2 587.1 420.9 587 378.8 586.9C340.4 586.8 340.4 586.8 339.2 585.3C336.4 582 338.1 579 344.9 575.3C355.3 569.6 355.7 565.7 348.2 543C347 539.3 345.8 535.1 345.5 533.6C344.4 528.4 344.2 528.3 331.9 527.8C326.1 527.6 319.1 527.4 316.5 527.4C313.9 527.4 304.5 527.5 295.7 527.6C277.2 527.8 277.5 527.7 275.9 532.3C271.7 544.9 269.1 554.5 268.7 559.1C268 566.5 271.9 573.1 279.3 576.8C286.9 580.6 286 586 277.7 586.7C272.5 587.1 234.7 587.3 228.1 587ZM322.2 505.8C336.9 505.5 336.9 505.4 333.2 494C332.6 491.9 330.3 485 328.3 478.6C326.2 472.2 324 464.9 323.3 462.3C322.6 459.7 321.4 455.8 320.6 453.7C319.7 451.5 318.1 446.6 317 442.8C312.3 425.8 309.6 423.7 306.3 434.2C302.2 447.4 296.1 466.6 292.7 477.5C284.2 503.9 284.1 504.1 286.1 505C288.1 505.9 296.4 506.4 304.8 506.2C309.1 506.1 317 505.9 322.2 505.8Z"/><path class="anim lt" d="M450.8 586.9C449.4 586.7 446.8 586.6 445.1 586.8C434.2 587.8 430.7 582.1 438.8 576.4C448.8 569.5 450.2 565.9 449.8 548.7C449.6 541.8 449.4 506.5 449.3 470.1C449.1 419.9 448.9 403.6 448.5 402.1C446.7 396.5 442.2 391.4 436.7 388.5C431.1 385.6 429.5 382.6 431.7 379.3C433.6 376.4 433.2 376.4 462.2 376.3C488.8 376.2 488.8 376.2 491.6 377.7C496.2 379.9 499.6 385.2 502 393.8C502.6 396 504.3 400.7 505.8 404.2C509.7 413.3 511.3 417.4 512.2 420C514 425.5 519.9 441.4 520.6 442.8C521 443.6 522.1 446.2 522.9 448.6C523.8 451 524.9 453.9 525.5 455.1C526.1 456.2 527.1 458.9 527.8 461C529.9 468 535.4 483.6 536 484.2C536.2 484.5 537.1 486.4 537.8 488.3C539.9 494 542.6 500.7 543.3 502.2C545.1 505.6 546.7 503.1 551.8 489C552.4 487.2 553.7 483.6 554.7 481.1C555.7 478.5 557.4 473.8 558.5 470.5C559.6 467.3 560.9 463.9 561.5 462.9C562 462 563.4 458.4 564.7 455C565.9 451.6 568 445.9 569.2 442.5C570.5 439.1 572.1 434.4 572.8 432.2C573.5 430.1 575 426.2 576 423.8C578 419.1 581.3 410.1 587.6 392.2C591 382.8 593.2 378.7 595.6 377.4C598.2 376 652.3 375.3 656.2 376.6C660.9 378.2 661 382.2 656.6 386.2C644.7 396.8 642.9 401.5 644 419.5C644.3 424.6 644.5 430.9 644.6 433.5C644.6 442.2 644.6 444.7 644.6 448.5C644.6 450.6 644.6 468.6 644.6 488.5C644.6 508.4 644.5 532.5 644.4 542.1C644.1 555.5 644.2 560 644.7 561.9C645.6 565.3 649.1 570.6 651.6 572.3C660.5 578.1 662.7 581.5 659.9 584.7C658.2 586.7 656.2 586.9 638.5 587C629.6 587.1 621.2 587.2 620 587.2C602.3 587.5 588 587 586.8 585.9C583.7 583.2 584.4 579.3 588.6 576.4C593.2 573.1 599.8 566 600.5 563.7C601.4 560.5 602.1 547.5 601.5 545C601.2 543.4 601.2 539.9 601.6 533.8C602 527 602 523.4 601.6 518.8C600.9 511.7 600.9 511.2 601.3 487.8C601.6 467.5 601.7 463.7 601.4 446.6C601.1 427.9 599.8 428.3 591.7 449C590.8 451.3 589.2 455.6 588 458.5C584.8 466.5 579.6 479.7 577.7 484.8C576.7 487.2 575.3 490.9 574.4 493C573.6 495.1 572.4 498.1 571.8 499.8C571.2 501.4 570.2 503.6 569.7 504.8C569.1 505.9 567.9 508.8 567 511.2C566.1 513.7 564.8 517 564 518.5C563.3 520 562.4 522.1 562 523.2C561.7 524.4 560.7 527 559.8 529.2C558.9 531.5 556.8 536.6 555.2 540.8C550.9 551.9 548.2 558.6 545.7 564.5C544.4 567.4 542.7 571.3 541.9 573.2C539.3 579.3 536.2 582.1 533.3 581C532 580.5 528.1 573.5 525.7 567.2C525.1 565.6 523.6 562.1 522.5 559.5C519.9 553.6 515.3 542.1 513.5 536.7C512.8 534.5 511 530.3 509.6 527.2C508.2 524.2 506.5 520 505.7 517.8C505 515.7 503.7 512.3 502.7 510.3C501.8 508.4 499.8 503.5 498.2 499.5C495 491 493.3 486.8 490.8 481C489.8 478.7 488.3 474.9 487.4 472.6C486.6 470.3 484.9 465.9 483.5 462.8C482.2 459.8 480.6 455.7 479.8 453.8C476.4 445.3 474.8 443.1 473.5 445.5C472.8 446.8 472.8 558.1 473.5 561.9C474.2 565.5 476.2 569.2 478.4 570.9C481 572.8 487.9 579.9 488.8 581.7C489.8 583.6 488.7 585.3 485.7 586.4C483.5 587.2 455.3 587.6 450.8 586.9Z"/><path class="anim lt" d="M706.9 586.2C705.3 585.4 704.3 582.6 704.7 580.6C705.1 578.7 706.2 577.8 710.2 575.5C714.1 573.4 718.1 568.4 719.7 563.8C720.7 560.8 721.1 542.4 720.5 526C720.5 523.9 720.5 497.2 720.7 466.5C721 407.7 720.8 402.6 719 397.8C717.6 394.2 713.6 389.8 709.4 387.2C701.9 382.6 702.2 376.9 710.1 376.3C726.3 375.1 759.7 375.1 775.9 376.3C783.8 376.9 784.1 382.6 776.6 387.2C772.4 389.8 768.4 394.2 767 397.8C765.2 402.6 765 407.7 765.3 466.5C765.5 497.2 765.5 523.9 765.5 526C764.9 542.4 765.3 560.8 766.3 563.8C767.9 568.4 771.9 573.4 775.8 575.5C779.8 577.8 780.9 578.7 781.3 580.6C781.7 582.6 780.7 585.4 779.1 586.2C777.1 587.2 708.9 587.2 706.9 586.2Z"/></g><g id="ltext" fill="currentColor"><path class="anim tl" d="M233.1 904.8C230.4 904 229.7 903.9 228 904.5C224.3 905.7 223 903.8 222.2 896.2C221.9 892.8 222 892.6 223.4 891C225.6 888.6 227.2 889 229.6 892.5C232.7 897 233.5 897.5 237.7 897.4C242.7 897.4 244.1 897 245 895.4C246.4 892.8 242.8 889.1 236.1 886.4C224.7 881.8 220.4 873.8 224.5 864.9C226.1 861.2 226.5 860.9 229.2 860C230.3 859.6 231.9 859 232.8 858.6C234.9 857.6 252.8 858.6 254 859.8C254.9 860.7 256.2 871 255.6 872.3C254.4 874.8 252.1 874.4 249.1 871.1C245.2 867 242.7 865.8 238.5 866.1C234.3 866.4 234 866.6 234 869.2C234 872.1 235.7 874.2 239 875.2C240.3 875.7 241.7 876.4 242 876.8C242.3 877.1 243.4 877.7 244.3 878C246.9 878.9 249.3 880.4 252.4 883.3C257.5 888 257.9 894 253.6 900.2C251.7 903 245.4 905.7 241.6 905.3C240.2 905.2 238.4 905.2 237.6 905.5C236.7 905.7 235.2 905.5 233.1 904.8Z"/><path class="anim tl" d="M274.5 903.7C273.2 902 273.2 901.2 274.8 899.4C276.2 897.7 276.1 898.9 276 881C276 866.1 276 866 273.1 866C270.7 866 270 866.5 268.8 869.1C267.9 870.9 267.5 871.3 266.2 871.4C264.3 871.6 261.7 869.4 262.3 868.1C262.5 867.6 262.8 865.8 262.9 864C263.6 858 263.3 858 282.6 858.1C299.4 858.1 299.7 858.2 301.1 861C302.2 863.3 302.3 868.9 301.2 870.4C299.7 872.6 296.6 871.6 295 868.5C293.9 866.4 293.2 866 290.8 866C288 866 288 865.9 288 882.4C288 897.7 288 897.7 290 899.5C292.3 901.7 292.4 902.1 290.8 903.8C288.8 905.7 276.1 905.7 274.5 903.7Z"/><path class="anim tl" d="M326.2 905.7C317.8 903.8 313.7 898.4 312.8 887.9C312.6 884.5 312.4 880.6 312.4 879.3C312.5 877.9 312.3 875.6 312 874.1C311.7 872.4 311.7 870.6 312 868.8C312.5 866 312.5 866 310.5 864.1C308.2 861.9 308.1 861.1 309.7 859.4C311.2 857.7 321.6 857 324.5 858.4C327.5 859.8 327.6 861.4 324.8 864.6C322.5 867.3 322.5 867.3 322.8 873.8C323.4 890.8 323.8 892.7 327 895.6C330.5 898.8 334.4 898.7 337.4 895.3C339.5 892.8 339.9 891 340 882C340.2 866.7 340.2 866.1 338.8 864.9C337 863.4 337 859.9 338.6 858.8C340.5 857.5 348.4 857.7 350.6 859.1C353.1 860.9 353.2 863.5 350.8 864.9C349.1 865.9 349.1 865.9 349 879.3C349 892.3 349 892.7 347.8 895.2C346 899.2 343.7 902 341.4 903C340.2 903.6 338.5 904.4 337.5 905C335.8 906 329.4 906.3 326.2 905.7Z"/><path class="anim tl" d="M363.1 904.3C360.7 901.4 360.8 899.5 363.1 898.5C364.8 897.8 364.8 897.8 364.5 889.2C364.3 880.7 364.3 875 364.6 869.1C364.7 866.6 364.6 865.8 364 865.5C361.7 864.4 361.2 864 361.1 863C360.5 859.4 363.2 857.8 369.1 858.2C371.1 858.3 375.3 858.5 378.5 858.6C384.5 858.8 384.9 858.9 392 862C396.1 863.8 400 867.6 400 869.8C400 870.1 400.3 870.6 400.7 871C402.3 872.3 403.1 876.9 402.9 883C402.7 888.5 402.6 888.9 400.5 893.2C399.4 895.7 397.9 898.3 397.3 898.9C395.6 900.8 390.2 903.5 387.1 904.1C383.2 904.8 363.6 905 363.1 904.3ZM383.2 896.9C385.4 896.3 389.3 893 390.1 891C392.1 886.5 391.9 877.2 389.8 873.2C387.3 868.2 379 864.2 376.6 866.6C375.8 867.4 375.7 895.1 376.5 896.5C377.1 897.7 379.9 897.8 383.2 896.9Z"/><path class="anim tl" d="M413.6 903.8C411.9 902.1 412.2 900.3 414.2 899.1C416 898 416 898 416 882.1C416 866.1 416 866.1 414.5 864.2C412.8 862.1 412.6 861.1 413.9 859.5C414.7 858.6 415.4 858.4 421 858.2C428.1 857.8 428.8 858 430.3 860.8C431.2 862.6 431.2 862.6 429.1 864.4C427 866.2 427 866.2 427 881.7C427 897.1 427 897.1 429 899.3C431.3 901.8 431.4 902.6 430 904C428.4 905.6 415.2 905.5 413.6 903.8Z"/><path class="anim tl" d="M456.2 904.8C453.3 904 447.6 901 446.2 899.4C444.1 897.2 440.3 889.4 439.8 886.2C438.6 878.8 439.4 874.5 443 869.3C444.5 867.2 446.1 864.8 446.5 864.1C447.2 863 451 860.5 455.2 858.6C457.7 857.4 461.9 856.9 463.5 857.4C464.4 857.7 465.9 858 466.8 858C469.2 858 476.1 861.7 478.1 864C482.3 868.9 483.2 870.7 484 875.1C486.3 887.6 483.5 895.1 473.5 902.9C470.4 905.3 461.9 906.2 456.2 904.8ZM466.5 897C467.7 896.5 469 895.6 469.3 895C469.6 894.5 470.3 893.5 470.9 892.8C471.5 892.2 472 891.2 472 890.6C472 889.9 472.3 888.9 472.6 888.4C472.9 887.7 473.1 885 473 881.1C472.9 874 472.1 871.5 468.8 868.1C466.8 866 466.8 866 462.9 866C458 866 455 867.5 453.7 870.4C452.1 874.1 451 877.3 451 878.3C451 878.9 450.6 879.9 450.1 880.5C449.2 881.7 449.2 881.8 450 883C450.5 883.7 451.1 885.1 451.2 886.2C451.9 890.3 455.6 896.1 458.2 897.2C460.4 898.2 463.9 898.1 466.5 897Z"/><path class="anim tl" d="M514 904C512.4 902.4 512.9 900.7 515.7 899.1C517.5 898 520 893.6 520 891.4C520 890.9 520.7 889 521.6 887.1C523.2 883.8 524.8 879.6 526.2 875C526.6 873.8 527.4 871.5 528 869.9C528.8 867.5 528.9 866.6 528.5 864.9C527.6 860.7 528.2 859.6 531.8 858.9C534.9 858.3 535.7 858.3 538.7 858.8C541.6 859.3 543.2 861.4 543.8 865.5C544 866.7 544.8 868.9 545.6 870.3C546.4 871.7 547 873.4 547 874.1C547 874.8 547.5 876.5 548.1 877.8C549.1 880.1 550.7 884.3 554 893.6C555.5 897.8 556.2 899 557.3 899C559.1 899 559.2 903 557.3 904.3C555.4 905.6 542.8 905.3 541.5 903.9C539.7 901.9 539.6 900.5 541.4 899C543.5 897.4 543.5 895.6 541.6 893.4C540.1 891.8 540.1 891.8 534.9 891.9C528.9 892.1 527.8 892.6 527 895.6C526.5 897.5 526.5 897.7 528 899.2C529.8 901.1 530 903.1 528.4 904.2C526.5 905.5 515.3 905.3 514 904ZM538.2 883.8C538.2 881.4 536.2 876.5 535.2 876.5C533.5 876.5 530.6 884.4 531.9 885.7C532 885.9 533.6 886 535.2 885.9C538.2 885.8 538.2 885.8 538.2 883.8Z"/><path class="anim tl" d="M567.6 904.1C566.1 901.3 566.6 899.5 569 898.7C570.1 898.4 570.2 896.2 570 875.5C569.9 866.2 569.9 866.2 568.4 864.9C565.6 862.3 567.1 858.6 571.2 858.1C578.5 857.3 583.2 859.5 584.5 864.5C585.4 867.9 592.5 882.6 593.4 882.9C594.2 883.1 597.9 877.6 598.3 875.7C598.5 874.7 599.6 872 600.8 869.6C606.6 858.3 607.2 857.8 614.4 858.3C621.9 858.9 623.5 860.8 619.2 864.3C617 866.2 617 866.2 617 882.1C617 898 617 898 618.8 899.1C620.8 900.3 621 901.8 619.4 903.6C617.6 905.5 605.1 905.6 603.2 903.7C601.6 902.1 601.7 901.7 604 899.5C606 897.7 606 897.7 606 890.2C606 882 605.7 880.7 604 882.2C603.5 882.7 603 883.5 603 884C603 884.5 602.3 886.2 601.5 887.8C600.7 889.3 600 890.9 600 891.2C600 891.5 599 894 597.8 896.8C595.5 902.2 594.2 903.4 591.8 902.8C590.5 902.5 586.5 897.1 586.5 895.6C586.5 895.3 585.9 893.9 585.2 892.5C584.6 891.1 584 889.6 584 889.1C584 887.9 581.3 882.4 580.3 881.6C579.1 880.6 578.4 882.7 578.8 886.3C579 888.1 578.9 889.6 578.4 890.9C577.2 893.9 577.8 897.9 579.6 898.8C582.2 900.1 582.6 901.9 580.8 903.8C579.1 905.4 568.4 905.7 567.6 904.1Z"/><path class="anim tl" d="M638.9 905C632.7 904.8 631.9 904.6 630.9 903.7C629.4 902.2 630 900.2 632.3 899.1C634 898.3 634 898.3 634 882.3C634 866.2 634 866.2 632 864.2C628.5 860.9 629.7 858.5 634.8 858.6C636.4 858.6 638.8 858.4 640.1 858.2C642.8 857.9 645.9 858.8 647.9 860.6C649.4 862 649.3 862.6 647.5 864.7C646 866.4 646 866.4 645.8 881.8C645.7 897.1 645.7 897.1 647.3 898.8C648.7 900.2 648.9 900.7 648.7 902.1C648.4 903.6 646.8 905.6 646.1 905.4C645.9 905.3 642.7 905.2 638.9 905Z"/><path class="anim tl" d="M683.1 903.9C681 902.4 681 901 683.2 899.3C685 897.9 685 897.9 685 882.2C685 866.4 685 866.4 683.5 864.7C681.7 862.6 681.5 860.6 683.1 859.2C684 858.4 684.8 858.3 690.7 858.4C697.1 858.5 697.3 858.6 698.4 859.9C699.5 861.3 699.9 863.5 699 863.5C698.7 863.5 697.9 864.1 697.2 864.7C696 866 696 866 696 880.9C696 893.8 696.1 896 696.8 896.5C697.5 897.2 707.5 897.4 708.5 896.8C708.7 896.6 709 895.6 709.2 894.5C709.6 892 710.1 891.7 712.8 892.8C715.6 893.9 716.3 895.3 715.2 897.8C714.8 898.8 714.5 900.2 714.5 901C714.5 901.7 714 903 713.5 903.7C712.4 905 712.4 905 698.6 905C685 905 684.7 905 683.1 903.9Z"/><path class="anim tl" d="M733.1 905C726.3 904.8 725.9 904.7 725 903.6C723.8 902.1 723.7 901.2 724.9 900.2C728.7 897 728.4 898.9 728.1 881.7C727.9 866.2 727.9 866.2 725.9 864.5C723.7 862.4 723.6 862 724.9 860.5C726.5 858.6 730.3 858.1 738.2 858.8C743.7 859.3 744.6 861.2 741 864.5C738.9 866.4 738.9 866.4 739 881.1C739.1 889.1 739.3 896.1 739.6 896.6C740 897.4 740.8 897.5 744.8 897.5C749.5 897.5 749.5 897.5 751.9 895.2C756.4 891.1 759.2 892.3 758.9 898.4C758.7 901.8 758.6 902.2 757.1 903.6C755.5 905 755.4 905 749.3 905C745.9 905 742.5 905.1 741.7 905.2C740.9 905.3 737 905.2 733.1 905Z"/><path class="anim tl" d="M782.5 905.2C782.1 905.1 780.5 904.6 779 904.1C774.3 902.7 769 897.7 768.3 894C768.1 893 767.6 891.9 767.3 891.5C763 886.3 765.3 871.6 771.4 865.4C772.4 864.4 773.9 862.9 774.8 862C777.4 859.3 780.1 858.2 787.2 857.2C788.7 857 790.3 857.3 793 858.2C797.1 859.6 798.6 859.8 800 859C802.1 857.9 805.2 860.6 805.3 863.7C805.4 864.8 805.6 867.2 805.8 869.1C806.1 872.1 806 872.4 804.9 873.2C802.8 874.7 799.5 873.7 799.5 871.6C799.5 870.5 796 867.1 794.3 866.6C787.8 864.6 781.7 866.1 779.4 870.3C778.4 871.9 777 878.9 777 881.6C777 885.2 779 893.7 780.1 894.8C780.9 895.6 787.5 898 789 898C792.1 898 797 894.5 798.4 891.3C800 887.7 802.2 887.1 804.5 889.5C810.4 895.3 797.1 907.7 787.9 904.9C786.4 904.5 785.7 904.5 785 904.9C784 905.5 783.7 905.6 782.5 905.2Z"/></g><rect class="fx marquee" x="165" y="152" width="697" height="658" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-width="3.5" stroke-dasharray="14 10"/><g class="fx cursor"><path d="M0 0v58l15-15 11 27 11-5-11-26h21z" fill="#2A2420" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/></g></svg>
+    <span class="hero-name"><span lang="ja">合同会社スタジオAMI</span><span lang="ko">합동회사 스튜디오 아미</span></span>
+  </h1>
+</header>
+
+<main>
+  <section class="sec" id="about" aria-labelledby="about-title">
+    <h2 class="sec-title" id="about-title">ABOUT</h2>
+    <p class="about-lead">
+      <span lang="ja">スタジオAMIは、日本と韓国のマンガ・デジタルコンテンツを翻訳・制作する会社です。</span>
+      <span lang="ko">스튜디오 아미는 일본과 한국의 만화·디지털 콘텐츠를 번역하고 제작하는 회사입니다.</span>
+    </p>
+    <ul class="biz">
+      <li class="card"><i></i><i></i><i></i><i></i>
+        <div class="icons"><svg viewBox="655 633 143 120" width="60" height="50" aria-hidden="true" focusable="false"><path fill="currentColor" d="M668.4 745.9C666.2 744.3 666.7 742.7 671.7 732.8C677 722.2 677 722 673.5 718.2C670.6 715.1 668 711.1 666.8 707.8C666.1 706 665 703.4 664.3 702.1C661.3 696.3 660.8 688.5 663 681.2C667.7 665.3 677.7 653.8 692.8 646.9C706.8 640.5 725.2 637.4 736.1 639.7C738.2 640.1 740.8 640.5 741.8 640.5C746 640.5 763.3 647.2 769.2 651.1C773.1 653.7 782.9 663.4 785.5 667.2C790.9 675.3 792 678.9 792 689.1C792 700.3 789.3 706.7 780.2 717.1C770.5 728.2 760.7 733.8 743.1 738.2C734.9 740.3 721.8 740.8 716.7 739.3C715.4 738.8 713.6 738.5 712.8 738.5C712 738.5 710.1 738.2 708.5 737.8C698.9 735.3 697.8 735.4 687.5 740C674.3 745.9 670.1 747.2 668.4 745.9Z"/><text x="727.5" y="708.9" text-anchor="middle" font-size="50" font-weight="700" fill="#fff" font-family="Zen Kaku Gothic New, sans-serif">あ</text></svg><svg viewBox="655 633 143 120" width="60" height="50" aria-hidden="true" focusable="false"><path fill="currentColor" transform="translate(1453.0 0) scale(-1 1)" d="M668.4 745.9C666.2 744.3 666.7 742.7 671.7 732.8C677 722.2 677 722 673.5 718.2C670.6 715.1 668 711.1 666.8 707.8C666.1 706 665 703.4 664.3 702.1C661.3 696.3 660.8 688.5 663 681.2C667.7 665.3 677.7 653.8 692.8 646.9C706.8 640.5 725.2 637.4 736.1 639.7C738.2 640.1 740.8 640.5 741.8 640.5C746 640.5 763.3 647.2 769.2 651.1C773.1 653.7 782.9 663.4 785.5 667.2C790.9 675.3 792 678.9 792 689.1C792 700.3 789.3 706.7 780.2 717.1C770.5 728.2 760.7 733.8 743.1 738.2C734.9 740.3 721.8 740.8 716.7 739.3C715.4 738.8 713.6 738.5 712.8 738.5C712 738.5 710.1 738.2 708.5 737.8C698.9 735.3 697.8 735.4 687.5 740C674.3 745.9 670.1 747.2 668.4 745.9Z"/><text x="725.5" y="707.9" text-anchor="middle" font-size="50" font-weight="700" fill="#fff" font-family="Noto Sans KR, sans-serif">아</text></svg></div>
+        <h3><span lang="ja">日韓ローカライゼーション</span><span lang="ko">한일 콘텐츠 로컬라이제이션</span></h3>
+        <p><span lang="ja">マンガ・デジタルコミックの日韓・韓日翻訳、写植、検品を行っています。</span><span lang="ko">만화·디지털 코믹의 일한·한일 번역, 식자, 검수를 하고 있습니다.</span></p>
+      </li>
+      <li class="card"><i></i><i></i><i></i><i></i>
+        <div class="icons"><svg viewBox="397.5 630 232 190" width="55" height="45" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="13.5"><rect x="411.5" y="643.8" width="204" height="136.5" rx="8"/><path d="M488 803.3H539"/></g><g fill="currentColor"><rect x="428.8" y="661" width="81" height="102" rx="4"/><rect x="517.2" y="661" width="81" height="47" rx="4"/><rect x="517.2" y="716" width="81" height="47" rx="4"/></g></svg><svg viewBox="402 94.5 223 223" width="52" height="52" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"><circle cx="513.5" cy="206" r="100"/><ellipse cx="513.5" cy="206" rx="51.4" ry="100"/><path d="M513.5 106V306M413.5 206H613.5M442.8 135.3A103 103 0 0 0 584.2 135.3M442.8 276.7A103 103 0 0 1 584.2 276.7"/></g></svg></div>
+        <h3><span lang="ja">デジタルコンテンツの企画・制作</span><span lang="ko">디지털 콘텐츠 기획·제작</span></h3>
+        <p><span lang="ja">デジタルコンテンツの企画・制作・販売と、著作権の取得・管理・許諾を行っています。</span><span lang="ko">디지털 콘텐츠의 기획·제작·판매와 저작권 취득·관리·허가 업무를 하고 있습니다.</span></p>
+      </li>
+      <li class="card"><i></i><i></i><i></i><i></i>
+        <div class="icons"><svg viewBox="633 218 151 147" width="50" height="49" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="12.0"><path d="M771.5 261.5V253.5A23 23 0 0 0 748.5 230.5H668A23 23 0 0 0 645 253.5V308A23 23 0 0 0 668 331H681.5L683 352.5L717.5 331"/><path d="M717.5 331H748.5A23 23 0 0 0 771.5 308V261.5"/></g><circle cx="686" cy="281" r="7" fill="currentColor"/><circle cx="708" cy="281" r="7" fill="currentColor"/><circle cx="730" cy="281" r="7" fill="currentColor"/></svg><svg viewBox="219 214 138 141" width="46" height="47" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="256" y="220.3" width="34.3" height="34.5" rx="3"/><rect x="225" y="258" width="34.5" height="34" rx="3"/><rect x="328" y="262" width="23" height="24" rx="3"/><rect x="277" y="283.5" width="45" height="43" rx="3"/><rect x="248" y="314" width="34" height="34.5" rx="3"/></g></svg></div>
+        <h3><span lang="ja">制作支援ツールの開発・運営</span><span lang="ko">제작 지원 툴 개발·운영</span></h3>
+        <p><span lang="ja">翻訳・写植・検品作業をサポートするツールを開発・運営しています。</span><span lang="ko">번역·식자·검수 작업을 돕는 툴을 개발·운영하고 있습니다.</span></p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="sec" id="company" aria-labelledby="company-title">
+    <h2 class="sec-title" id="company-title">COMPANY</h2>
+    <dl class="co">
+      <div><dt><span lang="ja">会社名</span><span lang="ko">회사명</span></dt><dd><span lang="ja">合同会社スタジオAMI<span class="nw">（Studio AMI LLC）</span></span><span lang="ko">합동회사 스튜디오 아미 <span class="nw">(Studio AMI LLC)</span></span></dd></div>
+      <div><dt><span lang="ja">設立</span><span lang="ko">설립</span></dt><dd><span lang="ja">2024年</span><span lang="ko">2024년</span></dd></div>
+      <div><dt><span lang="ja">資本金</span><span lang="ko">자본금</span></dt><dd><span lang="ja">500万円</span><span lang="ko">500만 엔</span></dd></div>
+      <div><dt><span lang="ja">取引銀行</span><span lang="ko">거래은행</span></dt><dd><span lang="ja">三井住友銀行／PayPay銀行</span><span lang="ko">미쓰이스미토모은행／PayPay은행</span></dd></div>
+      <div><dt><span lang="ja">代表者</span><span lang="ko">대표자</span></dt><dd><span lang="ja">業務執行社員　金 仁英</span><span lang="ko">업무집행사원 김인영</span></dd></div>
+      <div><dt><span lang="ja">所在地</span><span lang="ko">소재지</span></dt><dd>〒556-0011<br><span lang="ja">大阪府大阪市浪速区<span class="nw">難波中2-7-16-302</span></span><span lang="ko">오사카부 오사카시 나니와구 <span class="nw">난바나카 2-7-16-302</span></span></dd></div>
+      <div><dt><span lang="ja">電話番号</span><span lang="ko">전화번호</span></dt><dd><a href="tel:+81678785355"><span lang="ja">06-7878-5355</span><span lang="ko">+81-6-7878-5355</span></a></dd></div>
+      <div><dt><span lang="ja">メール</span><span lang="ko">이메일</span></dt><dd><span class="eml-gate"></span></dd></div>
+      <div><dt><span lang="ja">事業内容</span><span lang="ko">사업 내용</span></dt><dd>
+        <span lang="ja">日韓コンテンツのローカライゼーション<br>デジタルコンテンツの企画・制作・販売、著作権の取得・管理・許諾<br>制作支援ツールの開発・運営</span>
+        <span lang="ko">한일 콘텐츠 로컬라이제이션<br>디지털 콘텐츠의 기획·제작·판매, 저작권 취득·관리·허가<br>제작 지원 툴 개발·운영</span>
+      </dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer class="foot">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="154.5 309 693.5 344.5" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="8.5"><rect x="164.8" y="319.2" width="29.5" height="29.5"/><rect x="808.2" y="319.2" width="29.5" height="29.5"/><rect x="164.8" y="613.8" width="29.5" height="29.5"/><rect x="808.2" y="613.8" width="29.5" height="29.5"/></g><path fill="currentColor" d="M228.1 587C223.2 586.7 222.8 586.6 221.7 585.3C218.8 582 220.6 579.1 228 574.9C236.6 570.1 243.3 561.1 246.7 549.9C247.4 547.6 249.3 541.7 251 536.8C254.4 526.4 257.6 515.7 258.8 511C260 505.9 263.3 495.2 267 483.8C268.9 478 271.1 470.7 272 467.5C273.5 461.9 275.9 454.4 279.3 444.2C280.2 441.5 282 435.4 283.4 430.8C287.6 416.7 289.9 409.5 291.8 404C294.7 395.5 294.2 392.4 289.2 389.2C284 385.9 283.2 378.5 287.9 376.9C289.9 376.3 351.8 375.6 355.9 376.3C361.6 377.1 361.3 382.1 355.3 387.9C350.8 392.3 349.3 398 351.3 403.5C351.7 404.7 352.7 408.2 353.5 411.2C354.3 414.3 355.7 419 356.7 421.8C357.6 424.5 359 428.8 359.7 431.2C360.5 433.7 362.4 440 364.1 445.2C365.8 450.5 368.4 458.8 370 463.8C371.6 468.7 373.6 475.1 374.5 478C375.3 480.9 376.6 484.6 377.2 486.3C377.9 488 379 491.6 379.8 494.3C380.5 497 382.2 502.4 383.5 506.2C384.8 510.1 386.5 515.2 387.1 517.5C387.8 519.8 389.7 526.2 391.5 531.7C393.2 537.2 395 543.6 395.5 546C396.1 548.4 397.4 552.3 398.5 554.5C399.6 556.8 400.5 559 400.5 559.3C400.5 562.2 410.4 573.3 415.8 576.4C420.2 579 421.5 581 420.4 583.9C419.2 587.1 420.9 587 378.8 586.9C340.4 586.8 340.4 586.8 339.2 585.3C336.4 582 338.1 579 344.9 575.3C355.3 569.6 355.7 565.7 348.2 543C347 539.3 345.8 535.1 345.5 533.6C344.4 528.4 344.2 528.3 331.9 527.8C326.1 527.6 319.1 527.4 316.5 527.4C313.9 527.4 304.5 527.5 295.7 527.6C277.2 527.8 277.5 527.7 275.9 532.3C271.7 544.9 269.1 554.5 268.7 559.1C268 566.5 271.9 573.1 279.3 576.8C286.9 580.6 286 586 277.7 586.7C272.5 587.1 234.7 587.3 228.1 587ZM322.2 505.8C336.9 505.5 336.9 505.4 333.2 494C332.6 491.9 330.3 485 328.3 478.6C326.2 472.2 324 464.9 323.3 462.3C322.6 459.7 321.4 455.8 320.6 453.7C319.7 451.5 318.1 446.6 317 442.8C312.3 425.8 309.6 423.7 306.3 434.2C302.2 447.4 296.1 466.6 292.7 477.5C284.2 503.9 284.1 504.1 286.1 505C288.1 505.9 296.4 506.4 304.8 506.2C309.1 506.1 317 505.9 322.2 505.8ZM450.8 586.9C449.4 586.7 446.8 586.6 445.1 586.8C434.2 587.8 430.7 582.1 438.8 576.4C448.8 569.5 450.2 565.9 449.8 548.7C449.6 541.8 449.4 506.5 449.3 470.1C449.1 419.9 448.9 403.6 448.5 402.1C446.7 396.5 442.2 391.4 436.7 388.5C431.1 385.6 429.5 382.6 431.7 379.3C433.6 376.4 433.2 376.4 462.2 376.3C488.8 376.2 488.8 376.2 491.6 377.7C496.2 379.9 499.6 385.2 502 393.8C502.6 396 504.3 400.7 505.8 404.2C509.7 413.3 511.3 417.4 512.2 420C514 425.5 519.9 441.4 520.6 442.8C521 443.6 522.1 446.2 522.9 448.6C523.8 451 524.9 453.9 525.5 455.1C526.1 456.2 527.1 458.9 527.8 461C529.9 468 535.4 483.6 536 484.2C536.2 484.5 537.1 486.4 537.8 488.3C539.9 494 542.6 500.7 543.3 502.2C545.1 505.6 546.7 503.1 551.8 489C552.4 487.2 553.7 483.6 554.7 481.1C555.7 478.5 557.4 473.8 558.5 470.5C559.6 467.3 560.9 463.9 561.5 462.9C562 462 563.4 458.4 564.7 455C565.9 451.6 568 445.9 569.2 442.5C570.5 439.1 572.1 434.4 572.8 432.2C573.5 430.1 575 426.2 576 423.8C578 419.1 581.3 410.1 587.6 392.2C591 382.8 593.2 378.7 595.6 377.4C598.2 376 652.3 375.3 656.2 376.6C660.9 378.2 661 382.2 656.6 386.2C644.7 396.8 642.9 401.5 644 419.5C644.3 424.6 644.5 430.9 644.6 433.5C644.6 442.2 644.6 444.7 644.6 448.5C644.6 450.6 644.6 468.6 644.6 488.5C644.6 508.4 644.5 532.5 644.4 542.1C644.1 555.5 644.2 560 644.7 561.9C645.6 565.3 649.1 570.6 651.6 572.3C660.5 578.1 662.7 581.5 659.9 584.7C658.2 586.7 656.2 586.9 638.5 587C629.6 587.1 621.2 587.2 620 587.2C602.3 587.5 588 587 586.8 585.9C583.7 583.2 584.4 579.3 588.6 576.4C593.2 573.1 599.8 566 600.5 563.7C601.4 560.5 602.1 547.5 601.5 545C601.2 543.4 601.2 539.9 601.6 533.8C602 527 602 523.4 601.6 518.8C600.9 511.7 600.9 511.2 601.3 487.8C601.6 467.5 601.7 463.7 601.4 446.6C601.1 427.9 599.8 428.3 591.7 449C590.8 451.3 589.2 455.6 588 458.5C584.8 466.5 579.6 479.7 577.7 484.8C576.7 487.2 575.3 490.9 574.4 493C573.6 495.1 572.4 498.1 571.8 499.8C571.2 501.4 570.2 503.6 569.7 504.8C569.1 505.9 567.9 508.8 567 511.2C566.1 513.7 564.8 517 564 518.5C563.3 520 562.4 522.1 562 523.2C561.7 524.4 560.7 527 559.8 529.2C558.9 531.5 556.8 536.6 555.2 540.8C550.9 551.9 548.2 558.6 545.7 564.5C544.4 567.4 542.7 571.3 541.9 573.2C539.3 579.3 536.2 582.1 533.3 581C532 580.5 528.1 573.5 525.7 567.2C525.1 565.6 523.6 562.1 522.5 559.5C519.9 553.6 515.3 542.1 513.5 536.7C512.8 534.5 511 530.3 509.6 527.2C508.2 524.2 506.5 520 505.7 517.8C505 515.7 503.7 512.3 502.7 510.3C501.8 508.4 499.8 503.5 498.2 499.5C495 491 493.3 486.8 490.8 481C489.8 478.7 488.3 474.9 487.4 472.6C486.6 470.3 484.9 465.9 483.5 462.8C482.2 459.8 480.6 455.7 479.8 453.8C476.4 445.3 474.8 443.1 473.5 445.5C472.8 446.8 472.8 558.1 473.5 561.9C474.2 565.5 476.2 569.2 478.4 570.9C481 572.8 487.9 579.9 488.8 581.7C489.8 583.6 488.7 585.3 485.7 586.4C483.5 587.2 455.3 587.6 450.8 586.9ZM706.9 586.2C705.3 585.4 704.3 582.6 704.7 580.6C705.1 578.7 706.2 577.8 710.2 575.5C714.1 573.4 718.1 568.4 719.7 563.8C720.7 560.8 721.1 542.4 720.5 526C720.5 523.9 720.5 497.2 720.7 466.5C721 407.7 720.8 402.6 719 397.8C717.6 394.2 713.6 389.8 709.4 387.2C701.9 382.6 702.2 376.9 710.1 376.3C726.3 375.1 759.7 375.1 775.9 376.3C783.8 376.9 784.1 382.6 776.6 387.2C772.4 389.8 768.4 394.2 767 397.8C765.2 402.6 765 407.7 765.3 466.5C765.5 497.2 765.5 523.9 765.5 526C764.9 542.4 765.3 560.8 766.3 563.8C767.9 568.4 771.9 573.4 775.8 575.5C779.8 577.8 780.9 578.7 781.3 580.6C781.7 582.6 780.7 585.4 779.1 586.2C777.1 587.2 708.9 587.2 706.9 586.2Z"/></svg>
+  <small>© 2024–2026 Studio AMI LLC</small>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var TITLES = { ja: '合同会社スタジオAMI｜Studio AMI LLC', ko: '합동회사 스튜디오 아미｜Studio AMI LLC' };
+
+  // メールアドレスは base64(逆順) で保持し、文字認証を通過した時だけ組み立てる
+  var TOKEN = 'dGVuLmltYS1vaWR1dHNAaW1h';
+  var revealed = false;
+  var T = {
+    ja: { show: 'メールアドレスを表示', ph: '5文字を入力', ok: '確認', bad: '文字が一致しません。もう一度どうぞ。', alt: '別の文字にする', aria: '画像の5文字' },
+    ko: { show: '이메일 주소 보기', ph: '5글자 입력', ok: '확인', bad: '문자가 일치하지 않습니다. 다시 입력해 주세요.', alt: '다른 문자로', aria: '이미지 속 5글자' }
+  };
+  function lang() { return root.dataset.lang === 'ko' ? 'ko' : 'ja'; }
+  function address() { try { return atob(TOKEN).split('').reverse().join(''); } catch (e) { return ''; } }
+  function newCode() {
+    var c = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789', s = '';
+    for (var i = 0; i < 5; i++) s += c[Math.floor(Math.random() * c.length)];
+    return s;
+  }
+  function draw(cv, text) {
+    var dpr = 2, W = 160, H = 48, x = cv.getContext('2d');
+    cv.width = W * dpr; cv.height = H * dpr;
+    x.setTransform(dpr, 0, 0, dpr, 0, 0);
+    x.fillStyle = '#FFFFFF'; x.fillRect(0, 0, W, H);
+    for (var i = 0; i < 6; i++) {
+      x.strokeStyle = 'rgba(133,95,60,' + (0.25 + Math.random() * 0.3) + ')';
+      x.lineWidth = 1;
+      x.beginPath();
+      x.moveTo(Math.random() * W, Math.random() * H);
+      x.bezierCurveTo(Math.random() * W, Math.random() * H, Math.random() * W, Math.random() * H, Math.random() * W, Math.random() * H);
+      x.stroke();
+    }
+    for (var j = 0; j < text.length; j++) {
+      x.save();
+      x.translate(20 + j * 30, H / 2 + (Math.random() * 8 - 4));
+      x.rotate((Math.random() - 0.5) * 0.5);
+      x.font = '600 ' + (24 + Math.floor(Math.random() * 6)) + 'px Rokkitt, Georgia, serif';
+      x.fillStyle = Math.random() < 0.35 ? '#B08458' : '#2A2420';
+      x.textAlign = 'center';
+      x.textBaseline = 'middle';
+      x.fillText(text[j], 0, 0);
+      x.restore();
+    }
+    for (var k = 0; k < 50; k++) {
+      x.fillStyle = 'rgba(42,36,32,.18)';
+      x.fillRect(Math.random() * W, Math.random() * H, 1.5, 1.5);
+    }
+  }
+  function renderGates() {
+    var t = T[lang()];
+    document.querySelectorAll('.eml-gate').forEach(function (el) {
+      el.textContent = '';
+      if (revealed) {
+        var a = document.createElement('a'), m = address();
+        a.href = 'mai' + 'lto:' + m;
+        a.textContent = m;
+        a.className = 'mail-link';
+        el.appendChild(a);
+        return;
+      }
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'gate-btn';
+      b.textContent = t.show;
+      b.addEventListener('click', function () { openGate(el); });
+      el.appendChild(b);
+    });
+  }
+  function openGate(el) {
+    var t = T[lang()], answer = '';
+    el.textContent = '';
+    var panel = document.createElement('span'); panel.className = 'gate-panel';
+    var cv = document.createElement('canvas');
+    cv.setAttribute('role', 'img'); cv.setAttribute('aria-label', t.aria); cv.title = t.alt;
+    var row = document.createElement('span'); row.className = 'gate-row';
+    var inp = document.createElement('input');
+    inp.type = 'text'; inp.maxLength = 5; inp.autocomplete = 'off'; inp.spellcheck = false;
+    inp.placeholder = t.ph; inp.setAttribute('aria-label', t.ph); inp.setAttribute('autocapitalize', 'characters');
+    var ok = document.createElement('button'); ok.type = 'button'; ok.textContent = t.ok;
+    var msg = document.createElement('span'); msg.className = 'gate-msg'; msg.setAttribute('aria-live', 'polite');
+    var alt = document.createElement('button'); alt.type = 'button'; alt.className = 'gate-alt'; alt.textContent = t.alt;
+    function refresh() { answer = newCode(); draw(cv, answer); }
+    function submit() {
+      if (inp.value.trim().toUpperCase() === answer) { revealed = true; renderGates(); return; }
+      msg.textContent = t.bad; inp.value = ''; refresh(); inp.focus();
+    }
+    cv.addEventListener('click', refresh);
+    alt.addEventListener('click', function () { refresh(); inp.focus(); });
+    ok.addEventListener('click', submit);
+    inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); submit(); } });
+    row.appendChild(inp); row.appendChild(ok);
+    panel.appendChild(cv); panel.appendChild(row); panel.appendChild(msg); panel.appendChild(alt);
+    el.appendChild(panel);
+    refresh();
+    inp.focus();
+  }
+
+  function setLang(l) {
+    root.dataset.lang = l;
+    root.lang = l;
+    document.title = TITLES[l];
+    document.querySelectorAll('[data-set-lang]').forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.dataset.setLang === l));
+    });
+    try { sessionStorage.setItem('ami-lang', l); } catch (e) {}
+    renderGates();
+  }
+  document.querySelectorAll('[data-set-lang]').forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.dataset.setLang); });
+  });
+  setLang(lang());
+})();
+</script>
+<script>
+// ロゴの組み立て（約4.5秒）
+// AMI が押される → 言語の魔法（きらめき→モニターに漫画のコマ→吹き出しの あ→아）→ 技術の魔法（電子の粒子→地球儀）
+// → チャット（入力中…）→ I から伸びた矢印が吹き出しを突き破る → ドラッグで選択 → 枠が確定 → 社名
+(function () {
+  var root = document.documentElement;
+  var svg = document.querySelector('.hero-logo');
+  if (!svg) return;
+  var anims = [], decoys = [], raf = 0, settled = false;
+  var spin = svg.querySelector('.gspin');
+  function settle() {
+    if (settled) return;
+    settled = true;
+    cancelAnimationFrame(raf);
+    anims.forEach(function (a) { a.cancel(); });
+    svg.querySelectorAll('[data-dash]').forEach(function (el) { el.style.strokeDasharray = ''; el.removeAttribute('data-dash'); });
+    decoys.forEach(function (d) { d.remove(); });
+    if (spin) spin.setAttribute('rx', '51.4');
+    root.classList.remove('logo-anim');
+  }
+  if (!root.classList.contains('logo-anim')) return;
+  if (typeof svg.animate !== 'function') { settle(); return; }
+  try { document.fonts.load('700 50px "Noto Sans KR"', '아'); } catch (e) {}
+
+  var S = 1.15;   // 全体の速さ（1 = 約4.5秒、1.32 = 約6秒）
+  // ドラッグ選択：カーソルが吹き出しの上を通る時刻（アの消えるタイミングもここに合わせる）
+  var CURSOR_AT = 3000, CURSOR_DUR = 520, AT_BUBBLE = 0.62;
+  var OUT = 'cubic-bezier(.22,1,.36,1)', IN = 'cubic-bezier(.55,0,.85,.35)', IO = 'cubic-bezier(.45,0,.25,1)';
+  function $(s) { return svg.querySelector(s); }
+  function $$(s) { return Array.prototype.slice.call(svg.querySelectorAll(s)); }
+  function play(el, frames, at, dur, easing, fill) {
+    anims.push(el.animate(frames, { delay: at * S, duration: dur * S, easing: easing || OUT, fill: fill || 'both' }));
+  }
+  function draw(el, at, dur, easing) {          // 線を引く
+    var L = el.getTotalLength();
+    el.style.strokeDasharray = L + ' ' + (L + 4);
+    el.setAttribute('data-dash', '');
+    play(el, [
+      { strokeDashoffset: L + 2, opacity: 0 },
+      { strokeDashoffset: L, opacity: 1, offset: 0.03 },
+      { strokeDashoffset: 0, opacity: 1 }
+    ], at, dur, easing);
+  }
+  function pop(el, at, dur, from) {             // ポンと出る
+    play(el, [
+      { opacity: 0, transform: 'scale(' + (from || 0) + ')' },
+      { opacity: 1, transform: 'scale(1.18)', offset: 0.6 },
+      { opacity: 1, transform: 'none' }
+    ], at, dur, 'ease-out');
+  }
+
+  var hero = document.querySelector('.hero');
+  if (root.dataset.motion === 'calm') {
+    // 静かな版：飛ぶ・回る・揺れるは一切なし。部品が同じ順番でふわっと現れて組み上がるだけ（約2.8秒）
+    [['.lt', 0, 110], ['.star', 450, 80], ['.mdraw', 520, 0], ['.panel', 600, 70], ['.bub', 760, 0],
+     ['.px', 950, 50], ['.gdraw', 1000, 0], ['.gline', 1000, 0], ['.gspin', 1000, 0], ['.glat', 1000, 0],
+     ['.ckeep', 1350, 0], ['.arrow', 1450, 0], ['.ahead', 1450, 0],
+     ['.sq', 1750, 0], ['.ln', 1750, 0], ['.br', 1750, 0], ['.tl', 2000, 25]].forEach(function (c) {
+      $$(c[0]).forEach(function (el, i) { play(el, [{ opacity: 0 }, { opacity: 1 }], c[1] + i * c[2], 420, 'ease-out'); });
+    });
+    play(document.querySelector('.hero-name'), [{ opacity: 0 }, { opacity: 1 }], 2350, 420, 'ease-out');
+    Promise.all(anims.map(function (a) { return a.finished; })).then(settle, settle);
+    hero.addEventListener('click', function () { anims.forEach(function (a) { a.finish(); }); settle(); }, { once: true });
+    return;
+  }
+
+  // ① AMI：判子のように一文字ずつ
+  $$('.lt').forEach(function (l, i) {
+    play(l, [
+      { opacity: 0, transform: 'scale(1.4)' },
+      { opacity: 1, transform: 'scale(.96)', offset: 0.65 },
+      { opacity: 1, transform: 'none' }
+    ], i * 80, 380, 'cubic-bezier(.3,0,.2,1)');
+  });
+
+  // ② 言語の魔法：きらめき → モニター
+  $$('.star').forEach(function (s, i) {
+    play(s, [
+      { opacity: 0, transform: 'scale(0) rotate(-90deg)' },
+      { opacity: 1, transform: 'scale(1.45) rotate(10deg)', offset: 0.55 },
+      { opacity: 1, transform: 'none' }
+    ], 380 + i * 90, 440);
+  });
+  play($('.glint'), [
+    { opacity: 0, transform: 'scale(.6)' }, { opacity: 1, transform: 'scale(1)', offset: 0.4 }, { opacity: 0, transform: 'scale(1.35)' }
+  ], 560, 380);
+  $$('.mdraw').forEach(function (m, i) { draw(m, 500 + i * 330, i ? 160 : 420); });
+
+  // ③ 漫画のコマ → 吹き出し（あ → 아）
+  $$('.panel').forEach(function (p, i) { pop(p, 860 + i * 110, 220, 0.5); });
+  pop($('.bub'), 1000, 320);
+  play($('.ja'), [
+    { opacity: 0, transform: 'scaleY(1)' }, { opacity: 1, transform: 'scaleY(1)', offset: 0.3 },
+    { opacity: 1, transform: 'scaleY(1)', offset: 0.75 }, { opacity: 1, transform: 'scaleY(0)' }
+  ], 1080, 400, 'linear');
+  var KO_IN = 1480, KO_OFF = CURSOR_AT + CURSOR_DUR * AT_BUBBLE, KO_END = KO_OFF + 160, KO_LEN = KO_END - KO_IN;
+  play($('.ko'), [
+    { opacity: 1, transform: 'scaleY(0)' },
+    { opacity: 1, transform: 'scaleY(1)', offset: 94 / KO_LEN },
+    { opacity: 1, transform: 'scale(1)', offset: (KO_OFF - KO_IN) / KO_LEN },
+    { opacity: 0, transform: 'scale(.6)' }
+  ], KO_IN, KO_LEN, 'linear');
+
+  // ④ 技術の魔法：地球儀がワイヤーフレームで描かれて回り、その回転の勢いで電子の粒子（ピクセル）を吐き出す
+  var hero = document.querySelector('.hero');
+  var GX = 513.5, GY = 206, GR = 100;            // 地球儀の中心と半径（SVG 座標）
+  function limb(deg) { var a = deg * Math.PI / 180; return [GX + GR * Math.cos(a), GY + GR * Math.sin(a)]; }  // 外周上の点（0°=右・90°=下）
+  // 本物の5粒：回転中に左の縁から一粒ずつ飛び出し、自分の位置を少し行き過ぎてから収まる
+  $$('.px').forEach(function (r, i) {
+    var b = r.getBBox(), cx = b.x + b.width / 2, cy = b.y + b.height / 2;
+    var st = limb(150 + i * 14 + Math.random() * 8);        // 左下〜左〜左上の縁から
+    var sx = st[0] - cx, sy = st[1] - cy;                    // 出発点（自分の位置からの相対）
+    var ox = -24 - Math.random() * 22, oy = 14 + Math.random() * 18;   // 行き過ぎる量（外側へ）
+    var rot = (Math.random() < 0.5 ? -1 : 1) * (150 + Math.random() * 90);
+    play(r, [
+      { opacity: 0, transform: 'translate(' + sx.toFixed(1) + 'px,' + sy.toFixed(1) + 'px) rotate(0deg) scale(.25)' },
+      { opacity: 1, transform: 'translate(' + (sx * 0.8).toFixed(1) + 'px,' + (sy * 0.8).toFixed(1) + 'px) rotate(' + (rot * 0.2).toFixed(0) + 'deg) scale(.5)', offset: 0.12 },
+      { opacity: 1, transform: 'translate(' + ox.toFixed(1) + 'px,' + oy.toFixed(1) + 'px) rotate(' + (rot * 0.8).toFixed(0) + 'deg) scale(1.12)', offset: 0.62, easing: 'cubic-bezier(.3,0,.2,1)' },
+      { opacity: 1, transform: 'none' }
+    ], 1560 + i * 95, 520, 'cubic-bezier(.2,.6,.35,1)');
+  });
+  // 一緒に飛び散って消える細かな粒
+  var NS = 'http://www.w3.org/2000/svg', pxg = $('#pixels');
+  for (var j = 0; j < 10; j++) {
+    var d = document.createElementNS(NS, 'rect'), sz = 5 + Math.random() * 9;
+    var ang = 120 + Math.random() * 120, p0 = limb(ang), a = ang * Math.PI / 180, out = 60 + Math.random() * 140;
+    d.setAttribute('x', (p0[0] - sz / 2).toFixed(1)); d.setAttribute('y', (p0[1] - sz / 2).toFixed(1));
+    d.setAttribute('width', sz.toFixed(1)); d.setAttribute('height', sz.toFixed(1)); d.setAttribute('rx', '1.5');
+    d.style.opacity = '0';
+    pxg.appendChild(d); decoys.push(d);
+    play(d, [
+      { opacity: 0, transform: 'scale(.3)' },
+      { opacity: 0.85, transform: 'translate(' + (Math.cos(a) * out * 0.3).toFixed(1) + 'px,' + (Math.sin(a) * out * 0.3 + 6).toFixed(1) + 'px) scale(1)', offset: 0.2 },
+      { opacity: 0, transform: 'translate(' + (Math.cos(a) * out).toFixed(1) + 'px,' + (Math.sin(a) * out + 24).toFixed(1) + 'px) rotate(' + ((Math.random() * 2 - 1) * 180).toFixed(0) + 'deg) scale(.4)' }
+    ], 1520 + Math.random() * 520, 420 + Math.random() * 220, 'cubic-bezier(.2,.6,.35,1)');
+  }
+  draw($('.gdraw'), 1250, 420);
+  $$('.gline').forEach(function (g, i) { draw(g, 1380 + i * 80, 300); });
+  play(spin, [{ opacity: 0 }, { opacity: 1 }], 1420, 100, 'linear');
+  $$('.glat').forEach(function (g, i) { draw(g, 1700 + i * 60, 280); });
+  // 経線の楕円の幅を変えて「回る」ように見せる：0 → 100 → 0 → 51.4（半回転強）
+  var spinStart = performance.now() + 1420 * S, SPIN = 750 * S, END = Math.PI + Math.asin(0.514);
+  spin.setAttribute('rx', '0');
+  (function tick(now) {
+    if (settled) return;
+    var p = Math.min(Math.max((now - spinStart) / SPIN, 0), 1), e = p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+    spin.setAttribute('rx', Math.abs(100 * Math.sin(END * e)).toFixed(1));
+    if (p < 1) raf = requestAnimationFrame(tick);
+  })(performance.now());
+
+  // ⑤ チャット：輪郭が完全な状態で描かれ、入力中の点が弾む
+  draw($('.ckeep'), 1850, 300, 'linear');
+  draw($('.cgone'), 2150, 90, 'linear');
+  $$('.dot').forEach(function (dt, i) {
+    play(dt, [
+      { opacity: 0, transform: 'translateY(6px)' }, { opacity: 1, transform: 'translateY(0)', offset: 0.15 },
+      { transform: 'translateY(-10px)', offset: 0.35 }, { transform: 'translateY(0)', offset: 0.55 },
+      { transform: 'translateY(-10px)', offset: 0.75 }, { opacity: 1, transform: 'translateY(0)', offset: 0.88 },
+      { opacity: 0, transform: 'translateY(0) scale(.3)' }
+    ], 2160 + i * 90, 760 - i * 90, 'linear');
+  });
+
+  // ⑥ 突き破る：I から矢印が加速して伸び、吹き出しの右下の輪郭が割れて矢じりが刺さる
+  draw($('.arrow'), 2600, 340, IN);
+  pop($('.ahead'), 2920, 260);
+  play($('.cgone'), [{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translate(26px,18px) rotate(14deg)' }],
+       2940, 320, 'cubic-bezier(.2,.6,.3,1)', 'forwards');
+  play($('.impact'), [{ opacity: 0, transform: 'scale(.5)' }, { opacity: 1, transform: 'scale(1)', offset: 0.3 }, { opacity: 0, transform: 'scale(1.4)' }],
+       2940, 300, 'ease-out');
+  play($('.ckeep'), [{ transform: 'none' }, { transform: 'translate(-5px,2px)', offset: 0.25 }, { transform: 'translate(4px,-1px)', offset: 0.5 },
+                     { transform: 'translate(-2px,0)', offset: 0.75 }, { transform: 'none' }], 2940, 240, 'linear', 'forwards');
+
+  // ⑦ ドラッグで選択 → ⑧ 枠が確定
+  var mq = $('.marquee');
+  mq.style.transformOrigin = '0 0';
+  var DRAG = 'cubic-bezier(.45,0,.6,1)', SETTLE = 'cubic-bezier(.3,0,.25,1)';
+  play(mq, [
+    { opacity: 0, transform: 'scale(0)' },
+    { opacity: 1, transform: 'scale(.02)', offset: 0.05, easing: DRAG },
+    { opacity: 1, transform: 'scale(.806)', offset: AT_BUBBLE, easing: SETTLE },
+    { opacity: 1, transform: 'scale(1)', offset: 0.78 },
+    { opacity: 0, transform: 'scale(1)' }
+  ], CURSOR_AT, CURSOR_DUR, 'linear');
+  play($('.cursor'), [
+    { opacity: 0, transform: 'translate(165.5px,152px)' },
+    { opacity: 1, transform: 'translate(179.4px,165.2px)', offset: 0.05, easing: DRAG },
+    { opacity: 1, transform: 'translate(726.9px,682.3px)', offset: AT_BUBBLE, easing: SETTLE },
+    { opacity: 1, transform: 'translate(862px,810px)', offset: 0.78 },
+    { opacity: 0, transform: 'translate(872px,820px)' }
+  ], CURSOR_AT, CURSOR_DUR, 'linear');
+  $$('.sq').forEach(function (s, i) { pop(s, 3380 + i * 50, 300); });
+  $$('.ln').forEach(function (l) { draw(l, 3440, 380); });
+  $$('.br').forEach(function (b) { draw(b, 3540, 380); });
+
+  // ⑨ 社名
+  $$('.tl').forEach(function (t, i) {
+    play(t, [{ opacity: 0, transform: 'translateY(14px)' }, { opacity: 1, transform: 'none' }], 3760 + i * 34, 260);
+  });
+  play(document.querySelector('.hero-name'), [{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], 4160, 380);
+
+  Promise.all(anims.map(function (a) { return a.finished; })).then(settle, settle);
+  // 待ちたくない人はクリック（タップ）で即完成
+  hero.addEventListener('click', function () { anims.forEach(function (a) { a.finish(); }); settle(); }, { once: true });
+})();
+</script>
+</body>
+</html>
